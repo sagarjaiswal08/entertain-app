@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/entertain-app/static/css/main.6cebb1f6.css",
+    "main.js": "/entertain-app/static/js/main.df44c62f.js",
+    "static/js/453.5f3f64f1.chunk.js": "/entertain-app/static/js/453.5f3f64f1.chunk.js",
+    "index.html": "/entertain-app/index.html",
+    "main.6cebb1f6.css.map": "/entertain-app/static/css/main.6cebb1f6.css.map",
+    "main.df44c62f.js.map": "/entertain-app/static/js/main.df44c62f.js.map",
+    "453.5f3f64f1.chunk.js.map": "/entertain-app/static/js/453.5f3f64f1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6cebb1f6.css",
+    "static/js/main.df44c62f.js"
+  ]
+}
